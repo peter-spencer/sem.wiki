@@ -17,13 +17,13 @@ Mountain View, California 94043
 4. [Specimen Change](#4-specimen-change) (Page 7)
 5. [Electron Gun Alignment](#5-electron-gun-alignment) (Page 9)
 6. [Operation - Astigmatism Correction](#6-operation-astigmatism-correction) (Page 12)
-7. Photography (Page 16)
-8. Shutdown Procedure (Page 18)
-9. Replacement of Electron Gun Cartridge & Anode (Page 19)
-10. Replacement of Objective Aperture and Column Sleeve (Page 21)
-11. Cleaning Anode, Column Sleeves, Slits, Objective Aperture, & Replacement of Filament & Cleaning Electron Gun Cartridge (Page 23)
-12. Procedure for Changing Scintillator (Page 26)
-13. Operation of TV Scan (Page 28)
+7. [Photography](#7-photography) (Page 16)
+8. [Shutdown Procedure](#8-shutdown-procedure) (Page 18)
+9. [Replacement of Electron Gun Cartridge & Anode](#9-replacement-of-election-gun-cartridge-&-anode) (Page 19)
+10. [Replacement of Objective Aperture and Column Sleeve](#10-replacement-of-objective-aperture-and-column-sleeve) (Page 21)
+11. [Cleaning Anode, Column Sleeves, Slits, Objective Aperture, & Replacement of Filament & Cleaning Electron Gun Cartridge](#11-cleaning-anode-column-sleeves-slits-objective-aperture-&-replacement-of-filament-&-cleaning-electron-gun-cartridge) (Page 23)
+12. [Procedure for Changing Scintillator](#12-procedure-for-changing-scintillator) (Page 26)
+13. [Operation of TV Scan](#13-operation-of-tv-scan) (Page 28)
 
 Trouble Shooting Guide
 
