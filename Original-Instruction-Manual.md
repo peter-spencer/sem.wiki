@@ -19,7 +19,7 @@ Mountain View, California 94043
 6. [Operation - Astigmatism Correction](#6-operation-astigmatism-correction) (Page 12)
 7. [Photography](#7-photography) (Page 16)
 8. [Shutdown Procedure](#8-shutdown-procedure) (Page 18)
-9. [Replacement of Electron Gun Cartridge & Anode](#9-replacement-of-election-gun-cartridge-and-anode) (Page 19)
+9. [Replacement of Electron Gun Cartridge & Anode](#9-replacement-of-electron-gun-cartridge-and-anode) (Page 19)
 10. [Replacement of Objective Aperture and Column Sleeve](#10-replacement-of-objective-aperture-and-column-sleeve) (Page 21)
 11. [Cleaning Anode, Column Sleeves, Slits, Objective Aperture, and Replacement of Filament & Cleaning Electron Gun Cartridge](#11-cleaning-anode-column-sleeves-slits-objective-aperture-and-replacement-of-filament-and-cleaning-electron-gun-cartridge) (Page 23)
 12. [Procedure for Changing Scintillator](#12-procedure-for-changing-scintillator) (Page 26)
@@ -255,9 +255,7 @@ is recommended. The smaller aperture provides greater depth of field at the lowe
 
 5. Turn off diffusion pump cooling water.
 
-    **NOTE :**
-
-        REMEMBER - THE VACUUM VALVE MUST BE MOVED FROM ONE POSITION TO ANOTHER IN SEQUENCE 1-2-3, 1-2-3-, 1-2-3 -. ALSO, THE COLUMN VENT AND FOELINE VENT VALVES MUST NOT BE USED UNLESS THE MAIN VALVE IS IN THE NUMBER "1" POSITION.
+    **NOTE:** REMEMBER - THE VACUUM VALVE MUST BE MOVED FROM ONE POSITION TO ANOTHER IN SEQUENCE 1-2-3, 1-2-3-, 1-2-3 -. ALSO, THE COLUMN VENT AND FOELINE VENT VALVES MUST NOT BE USED UNLESS THE MAIN VALVE IS IN THE NUMBER "1" POSITION.
 
 ## 9. REPLACEMENT OF ELECTRON GUN CARTRIDGE AND ANODE
 
